@@ -1,0 +1,23 @@
+2026-12-03 14:58:07,547 | INFO | === Revit Sheet QA Script Started ===
+2026-12-03 14:58:07,547 | DEBUG | Processing row for sheet: A-101
+2026-12-03 14:58:07,548 | INFO | A-101: Validated successfully (Rev 2)
+2026-12-03 14:58:07,548 | DEBUG | Finished processing A-101
+2026-12-03 14:58:07,548 | DEBUG | Processing row for sheet: S-201
+2026-12-03 14:58:07,548 | WARNING | S-201: 'drawn_by' parameter is empty (Skipped for BIM Coordinator review)
+2026-12-03 14:58:07,548 | DEBUG | Finished processing S-201
+2026-12-03 14:58:07,548 | DEBUG | Processing row for sheet: X-999
+2026-12-03 14:58:07,548 | ERROR | X-999: Invalid sheet number format (got 'X-999')
+2026-12-03 14:58:07,548 | DEBUG | Finished processing X-999
+2026-12-03 14:58:07,548 | DEBUG | Processing row for sheet: M-301
+2026-12-03 14:58:07,548 | ERROR | M-301: Invalid revision value - Revision must be >= 0 (got -1)
+2026-12-03 14:58:07,548 | DEBUG | Finished processing M-301
+2026-12-03 14:58:07,548 | DEBUG | Processing row for sheet: A-102
+2026-12-03 14:58:07,548 | ERROR | A-102: Invalid revision value - invalid literal for int() with base 10: 'RevA'
+2026-12-03 14:58:07,548 | DEBUG | Finished processing A-102
+2026-12-03 14:58:07,548 | DEBUG | Processing row for sheet: S-202
+2026-12-03 14:58:07,548 | ERROR | S-202: Missing required key 'revision'
+2026-12-03 14:58:07,548 | DEBUG | Finished processing S-202
+2026-12-03 14:58:07,548 | DEBUG | Processing row for sheet: M-302
+2026-12-03 14:58:07,548 | INFO | M-302: Validated successfully (Rev 3)
+2026-12-03 14:58:07,548 | DEBUG | Finished processing M-302
+2026-12-03 14:58:07,548 | INFO | === QA Finished | Processed: 7 | Valid: 2 | Failed: 5 ===
