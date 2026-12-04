@@ -1,0 +1,26 @@
+2026-12-04 07:01:06,238 | INFO | === MEP Duct QA Audit Started ===
+2026-12-04 07:01:06,238 | DEBUG | Processing duct: DCT-101
+2026-12-04 07:01:06,238 | INFO | DCT-101: Validated successfully (Velocity: 4.8 m/s)
+2026-12-04 07:01:06,238 | DEBUG | Finished processing DCT-101
+2026-12-04 07:01:06,238 | DEBUG | Processing duct: DCT-102
+2026-12-04 07:01:06,238 | WARNING | DCT-102: 'system' parameter is empty
+2026-12-04 07:01:06,238 | DEBUG | Finished processing DCT-102
+2026-12-04 07:01:06,238 | DEBUG | Processing duct: DCT-103
+2026-12-04 07:01:06,238 | ERROR | DCT-103: Invalid system type 'Cooling'
+2026-12-04 07:01:06,238 | DEBUG | Finished processing DCT-103
+2026-12-04 07:01:06,238 | DEBUG | Processing duct: DCT-104
+2026-12-04 07:01:06,238 | ERROR | DCT-104: Area cannot be zero when calculating velocity
+2026-12-04 07:01:06,238 | DEBUG | Finished processing DCT-104
+2026-12-04 07:01:06,238 | DEBUG | Processing duct: DCT-105
+2026-12-04 07:01:06,238 | ERROR | DCT-105: Invalid numeric value - Airflow cannot be negative (got -0.5)
+2026-12-04 07:01:06,238 | DEBUG | Finished processing DCT-105
+2026-12-04 07:01:06,238 | DEBUG | Processing duct: DCT-106
+2026-12-04 07:01:06,238 | ERROR | DCT-106: Invalid numeric value - could not convert string to float: 'N/A'
+2026-12-04 07:01:06,238 | DEBUG | Finished processing DCT-106
+2026-12-04 07:01:06,238 | DEBUG | Processing duct: DCT-107
+2026-12-04 07:01:06,238 | ERROR | DCT-107: Missing required key 'area'
+2026-12-04 07:01:06,238 | DEBUG | Finished processing DCT-107
+2026-12-04 07:01:06,238 | DEBUG | Processing duct: DCT-108
+2026-12-04 07:01:06,238 | INFO | DCT-108: Validated successfully (Velocity: 6.0 m/s)
+2026-12-04 07:01:06,238 | DEBUG | Finished processing DCT-108
+2026-12-04 07:01:06,238 | INFO | === Audit Finished | Processed: 8 | Valid: 2 | Failed: 6 ===
