@@ -1,0 +1,29 @@
+2026-12-04 08:51:13,532 | INFO | === Electrical Load QA Audit Started ===
+2026-12-04 08:51:13,532 | DEBUG | Processing equipment: EQ-101
+2026-12-04 08:51:13,532 | INFO | EQ-101: Validated successfully (Current: 20.0 A)
+2026-12-04 08:51:13,532 | DEBUG | Finished processing EQ-101
+2026-12-04 08:51:13,532 | DEBUG | Processing equipment: EQ-102
+2026-12-04 08:51:13,532 | WARNING | EQ-102: 'panel' parameter is empty (Flagged for BIM Coordinator)
+2026-12-04 08:51:13,533 | DEBUG | Finished processing EQ-102
+2026-12-04 08:51:13,533 | DEBUG | Processing equipment: EQ-103
+2026-12-04 08:51:13,533 | ERROR | EQ-103: Invalid panel prefix 'HVAC-01'
+2026-12-04 08:51:13,533 | DEBUG | Finished processing EQ-103
+2026-12-04 08:51:13,533 | DEBUG | Processing equipment: EQ-104
+2026-12-04 08:51:13,533 | ERROR | EQ-104: Voltage cannot be zero when calculating current
+2026-12-04 08:51:13,533 | DEBUG | Finished processing EQ-104
+2026-12-04 08:51:13,533 | DEBUG | Processing equipment: EQ-105
+2026-12-04 08:51:13,533 | ERROR | EQ-105: Invalid numeric value - Power must be > 0 (got -500.0)
+2026-12-04 08:51:13,533 | DEBUG | Finished processing EQ-105
+2026-12-04 08:51:13,533 | DEBUG | Processing equipment: EQ-106
+2026-12-04 08:51:13,533 | ERROR | EQ-106: Invalid numeric value - could not convert string to float: 'TBD'
+2026-12-04 08:51:13,533 | DEBUG | Finished processing EQ-106
+2026-12-04 08:51:13,533 | DEBUG | Processing equipment: EQ-107
+2026-12-04 08:51:13,533 | ERROR | EQ-107: Missing required key 'voltage_v'
+2026-12-04 08:51:13,533 | DEBUG | Finished processing EQ-107
+2026-12-04 08:51:13,533 | DEBUG | Processing equipment: EQ-108
+2026-12-04 08:51:13,533 | INFO | EQ-108: Validated successfully (Current: 25.0 A)
+2026-12-04 08:51:13,533 | DEBUG | Finished processing EQ-108
+2026-12-04 08:51:13,533 | DEBUG | Processing equipment: EQ-109
+2026-12-04 08:51:13,533 | INFO | EQ-109: Validated successfully (Current: 5.0 A)
+2026-12-04 08:51:13,533 | DEBUG | Finished processing EQ-109
+2026-12-04 08:51:13,533 | INFO | === Audit Finished | Processed: 9 | Valid: 3 | Failed: 6 | Total Power: 15.0 kW ===
