@@ -1,0 +1,7 @@
+HIGH | L01 | Fire door D-104 missing rating
+LOW | L01 | Room tag R-102 overlapping wall
+   
+HIGH | L02 | Structural beam clashes with HVAC duct
+MEDIUM | L02 | Window W-205 sill height mismatch
+LOW | L03 | Sheet A-301 titleblock date outdated
+HIGH | L03 | Unplaced room found in schedule

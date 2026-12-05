@@ -1,0 +1,3 @@
+HIGH | L01 | Fire door D-104 missing rating
+HIGH | L02 | Structural beam clashes with HVAC duct
+HIGH | L03 | Unplaced room found in schedule
