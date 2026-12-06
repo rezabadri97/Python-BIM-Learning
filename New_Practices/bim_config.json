@@ -6,10 +6,12 @@
         "L01",
         "L02",
         "L03",
-        "Roof"
+        "Roof",
+        "L04"
     ],
     "qa_rules": {
-        "min_door_width_m": 0.85,
+        "min_door_width_m": 0.9,
         "min_fire_rating": 60
-    }
+    },
+    "last_updated_by": "BIM_Coordinator"
 }
