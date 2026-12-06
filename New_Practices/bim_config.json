@@ -1,0 +1,15 @@
+{
+    "project_name": "پروژه برج الف",
+    "revit_version": 2025,
+    "is_metric": true,
+    "allowed_levels": [
+        "L01",
+        "L02",
+        "L03",
+        "Roof"
+    ],
+    "qa_rules": {
+        "min_door_width_m": 0.85,
+        "min_fire_rating": 60
+    }
+}
