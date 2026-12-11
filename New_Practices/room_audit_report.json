@@ -1,0 +1,13 @@
+{
+    "total_rooms": 4,
+    "avg_area_m2": 27.0,
+    "largest_room": {
+        "id": "R-104",
+        "name": "Lobby",
+        "area_m2": 45.5
+    },
+    "small_room_ids": [
+        "R-101",
+        "R-103"
+    ]
+}
