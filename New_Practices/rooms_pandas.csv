@@ -1,0 +1,7 @@
+Room_ID,Name,Level,Area_m2,Occupancy
+R-101,Lobby,L01,48.0,20
+R-102,Office_A,L01,24.5,4
+R-103,Meeting,L01,36.0,12
+R-104,Office_B,L02,28.0,5
+R-105,Storage,L02,12.5,1
+R-106,Archive,L02,16.0,2
